@@ -52,6 +52,41 @@ PAIRS = [
 ]
 
 
+
+
+PAIRS2 = [
+    ('На одной улице кто-то замечает блик в окне, кто-то — тень на стене. В World In Focus мы собираем фотографии разных людей, чтобы увидеть знакомые места их глазами.', 'На одной улице кто-то замечает блик в окне, кто-то — тень на стене. Я собираю свои кадры, чтобы показать знакомые места такими, какими вижу их сам.'),
+    ('On the same street, one of us sees a reflection in a window, another a shadow on a wall. World In Focus brings different photographers together to see familiar places through their eyes.', 'On the same street, one person notices a reflection in a window, another a shadow on a wall. I collect my own frames to show familiar places the way I see them.'),
+    ('World In Focus начался с канала в Telegram. Его создал @CorruptMemory. У дневника несколько авторов, и у каждого свой взгляд. В одной ленте встречаются и звёздное небо, и свет жёлтого фонаря у дома.', 'World In Focus начался с канала в Telegram, который я веду. Здесь только мои кадры: от звёздного неба до света фонаря у дома.'),
+    ('World In Focus began as a Telegram channel created by @CorruptMemory. Several photographers share this diary, each with a different eye. A starry sky and the light of a street lamp near home sit side by side.', 'World In Focus began as a Telegram channel I run. Every photograph here is mine — from a starry sky to the light of a street lamp near home.'),
+    ('Для сайта мы выбрали 51 фотографию. В архиве можно искать по темам, а в сериях смотреть кадры подряд. В серии «Свет рядом» за закатом над водой идёт жёлтый фонарь, а следом — лестница в полосах солнца.', 'Для сайта я выбрал 51 фотографию. В архиве можно искать по темам, а в сериях смотреть кадры подряд.'),
+    ('There are 51 photographs on the site. Browse by subject in the archive or see them in sequence. In “Light, close by”, sunset over water gives way to a lamp and a sunlit staircase.', 'I picked 51 photographs for this site. Browse by subject in the archive or see them in sequence.'),
+    ('В канале выходят работы разных фотографов. Свой кадр тоже можно предложить редакции. Пришлите его в личные сообщения канала и укажите, как подписать вашу работу.', 'В канале только мои работы. Если хотите предложить съёмку или совместный проект — напишите мне в личные сообщения канала.'),
+    ('The channel features work by several photographers. You can send a photograph of your own to the editors. Tell us how you would like to be credited in the post.', 'The channel features only my work. If you would like to propose a shoot or a collaboration, message me on Telegram.'),
+    ('Откройте личные сообщения канала, прикрепите свой снимок файлом и добавьте имя или ник для подписи. Если это серия, укажите порядок кадров.', 'Напишите мне в Telegram: расскажите, что хотите снять, где и когда. Я отвечу и предложу варианты по свету и месту.'),
+    ('Open the channel inbox, attach your photograph as a file, and include the name or handle to credit. For a series, tell us the order of the images.', 'Message me on Telegram and tell me what you would like to shoot, where and when. I will reply with ideas for light and location.'),
+    ('Загляните в подпись к публикации в Telegram. Если имени там нет, пришлите нам название фотографии с сайта или ссылку на пост. Так нам будет проще найти автора.', 'Если подписи нет, пришлите мне название кадра с сайта или ссылку на пост — так проще найти нужный файл.'),
+    ('Check the Telegram caption. If there is no credit, send us the title from this site or a link to the post to help us identify the photographer.', 'If a caption is missing, send me the title from this site or a link to the post and I will find the file.'),
+    ('Как связаться с командой?', 'Как со мной связаться?'),
+    ('How can I reach the team?', 'How can I get in touch?'),
+    ('Авторы работ', 'Мои работы'),
+    ('Photographers', 'Автор'),
+    ('Общий фотодневник в Telegram. Снимаем город, природу и то, что между ними.', 'Мой фотодневник в Telegram. Снимаю город, природу и то, что между ними.'),
+    ('A shared photo diary on Telegram. We photograph the city, nature and the space in between.', 'My photo diary on Telegram. I photograph the city, nature and the space in between.'),
+    ('Кнопки связи ведут в Telegram. Вы сами выбираете, что отправить команде. У Telegram, Instagram и TikTok свои правила обработки данных. По вопросам об опубликованных материалах напишите нам.', 'Кнопки связи ведут в Telegram. Вы сами выбираете, что мне отправить. У Telegram, Instagram и TikTok свои правила обработки данных. По вопросам об опубликованных материалах напишите мне.'),
+    ('Contact links open Telegram. You choose what to send to the team. Telegram, Instagram and TikTok have their own privacy policies. Contact us about material published here.', 'Contact links open Telegram. You choose what to send me. Telegram, Instagram and TikTok have their own privacy policies. Message me about anything published here.'),
+    ('Права на снимки остаются у их авторов. В канале публикуются работы нескольких человек. Если вы не нашли подпись, уточните у команды, кому принадлежит кадр.', 'Права на все снимки принадлежат мне. Если не нашли подпись, напишите мне — подскажу, что за кадр.'),
+    ('Photographers retain the rights to their photographs. Several people contribute to the channel. Ask the team about any missing credits.', 'All photographs are mine and remain my property. If a caption is missing, message me and I will identify the frame.'),
+    ('Написать автору', 'Написать мне'),
+    ('Уточнить авторство', 'Написать мне'),
+    ('Message the author', 'Message me'),
+    ('Присылайте свои фотографии или работы, на публикацию которых у вас есть разрешение. Укажите автора, желаемую подпись и где можно показать снимок — в канале, на сайте или в обоих местах. Отправка не гарантирует публикацию.', 'Если хотите предложить съёмку или совместный проект, напишите мне в Telegram: идею, место и дату. Я отвечу.'),
+    ('Send photographs or work you have permission to publish. Include the author, the credit you would like, and where it may appear — the channel, the site, or both. Sending a photo does not guarantee publication.', 'If you would like to propose a shoot or a collaboration, message me on Telegram with the idea, the place and the date. I will reply.'),
+    ('В «Избранном» нажмите на фотографию, затем выберите «Во весь экран». В сериях и архиве достаточно одного нажатия. Листайте свайпом или стрелками клавиатуры.', 'Нажмите на фотографию — откроется окно просмотра. Кнопка «Во весь экран» развернёт кадр на весь экран. Листайте свайпом или стрелками клавиатуры.'),
+    ('In Selected works, click a photograph and then Full screen. In Series and Archive, a single tap opens it. Swipe or use the arrow keys to browse.', 'Tap a photograph to open the viewer. The Full screen button expands the frame. Swipe or use the arrow keys to browse.'),
+]
+
+
 def _esc(s: str) -> str:
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
             .replace('"', "&quot;"))
@@ -157,6 +192,15 @@ def _inject_blue(html: str) -> str:
     return html.replace("</head>", '<link rel="stylesheet" href="assets/blue.css">\n</head>', 1)
 
 
+def _inject_fix(html: str) -> str:
+    """Поведение просмотра (окно + кнопка полного экрана)."""
+    import os as _os
+    if not _os.path.isfile(_os.path.join(SITE, "assets", "wif-fix.js")):
+        return html
+    html = re.sub(r'\s*<script src="assets/wif-fix\.js"[^>]*></script>', "", html)
+    return html.replace("</body>", '<script src="assets/wif-fix.js" defer></script>\n</body>', 1)
+
+
 def _inject_tuning(html: str) -> str:
     html = re.sub(r'\s*<link rel="stylesheet" href="assets/tuning\.css">', "", html)
     html = re.sub(r'\s*<script src="assets/tuning\.js"></script>', "", html)
@@ -200,10 +244,15 @@ def main() -> int:
             replaced += html.count(a)
             html = html.replace(a, b)
 
+    for a, b in PAIRS2:
+        if a in html:
+            html = html.replace(a, b)
+
     html = _scrub_card(html)
     html = _strip_version(html)
     html = _inject_newyear(html)
     html = _inject_blue(html)
+    html = _inject_fix(html)
     html = _inject_tuning(html)
     html = _inject_stub(html)
 

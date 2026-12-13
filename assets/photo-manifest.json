@@ -13,8 +13,8 @@
       },
       {
         "file": "spiral-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "spiral-w1280.webp",
@@ -34,8 +34,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Портрет на скейт-рампе",
     "altEn": "Портрет на скейт-рампе",
     "section": "hero"
@@ -54,8 +54,8 @@
       },
       {
         "file": "fern-sm.webp",
-        "width": 547,
-        "height": 365
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "fern-w800.webp",
@@ -75,8 +75,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 547,
-    "previewHeight": 365,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "Отдых на траве",
     "altEn": "Отдых на траве",
     "section": "selected"
@@ -95,8 +95,8 @@
       },
       {
         "file": "milky-way-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "milky-way.webp",
@@ -106,8 +106,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Пара у старой стены",
     "altEn": "Пара у старой стены",
     "section": "selected"
@@ -126,8 +126,8 @@
       },
       {
         "file": "archive-01-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-01.webp",
@@ -137,8 +137,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Золотой час на скамейке",
     "altEn": "Золотой час на скамейке",
     "section": "chapters"
@@ -157,8 +157,8 @@
       },
       {
         "file": "night-drive-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "night-drive.webp",
@@ -168,8 +168,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "Руки к небу",
     "altEn": "Руки к небу",
     "section": "archive"
@@ -188,8 +188,8 @@
       },
       {
         "file": "lantern-sm.webp",
-        "width": 534,
-        "height": 801
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "lantern-w800.webp",
@@ -209,8 +209,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 534,
-    "previewHeight": 801,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Портрет в парке",
     "altEn": "Портрет в парке",
     "section": "featured"
@@ -229,8 +229,8 @@
       },
       {
         "file": "archive-14-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-14.webp",
@@ -240,8 +240,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "Закат над Москвой",
     "altEn": "Закат над Москвой",
     "section": "archive"
@@ -260,8 +260,8 @@
       },
       {
         "file": "blue-motion-sm.webp",
-        "width": 820,
-        "height": 1093
+        "width": 1200,
+        "height": 1600
       },
       {
         "file": "blue-motion.webp",
@@ -271,8 +271,8 @@
     ],
     "width": 1350,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1093,
+    "previewWidth": 1200,
+    "previewHeight": 1600,
     "altRu": "Магия момента",
     "altEn": "Магия момента",
     "section": "archive"
@@ -291,8 +291,8 @@
       },
       {
         "file": "dusk-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "dusk-w1280.webp",
@@ -312,8 +312,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Легенды советского автоспорта",
     "altEn": "Легенды советского автоспорта",
     "section": "chapters"
@@ -332,8 +332,8 @@
       },
       {
         "file": "skyline-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "skyline.webp",
@@ -343,8 +343,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "Голубь в полёте",
     "altEn": "Голубь в полёте",
     "section": "archive"
@@ -363,8 +363,8 @@
       },
       {
         "file": "birds-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "birds.webp",
@@ -374,8 +374,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Взгляд в сторону",
     "altEn": "Взгляд в сторону",
     "section": "archive"
@@ -394,8 +394,8 @@
       },
       {
         "file": "perspective-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "perspective.webp",
@@ -405,8 +405,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "На набережной",
     "altEn": "На набережной",
     "section": "archive"
@@ -425,8 +425,8 @@
       },
       {
         "file": "golden-hour-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "golden-hour-w1280.webp",
@@ -446,8 +446,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "С телефоном у парапета",
     "altEn": "С телефоном у парапета",
     "section": "featured"
@@ -466,8 +466,8 @@
       },
       {
         "file": "red-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "red.webp",
@@ -477,8 +477,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Московская архитектура",
     "altEn": "Московская архитектура",
     "section": "archive"
@@ -497,8 +497,8 @@
       },
       {
         "file": "drift-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "drift.webp",
@@ -508,8 +508,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Ночная нежность",
     "altEn": "Ночная нежность",
     "section": "archive"
@@ -528,8 +528,8 @@
       },
       {
         "file": "wheel-sm.webp",
-        "width": 547,
-        "height": 820
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "wheel.webp",
@@ -539,8 +539,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 547,
-    "previewHeight": 820,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "Осенний вечер",
     "altEn": "Осенний вечер",
     "section": "archive"
@@ -559,8 +559,8 @@
       },
       {
         "file": "archive-02-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-02.webp",
@@ -570,8 +570,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0167",
     "altEn": "DSC0167",
     "section": "archive"
@@ -590,8 +590,8 @@
       },
       {
         "file": "archive-03-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-03.webp",
@@ -601,8 +601,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0201",
     "altEn": "DSC0201",
     "section": "archive"
@@ -621,8 +621,8 @@
       },
       {
         "file": "archive-04-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-04.webp",
@@ -632,8 +632,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC0213",
     "altEn": "DSC0213",
     "section": "archive"
@@ -652,8 +652,8 @@
       },
       {
         "file": "archive-05-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-05.webp",
@@ -663,8 +663,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0217",
     "altEn": "DSC0217",
     "section": "archive"
@@ -683,8 +683,8 @@
       },
       {
         "file": "archive-06-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-06.webp",
@@ -694,8 +694,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0219",
     "altEn": "DSC0219",
     "section": "archive"
@@ -714,8 +714,8 @@
       },
       {
         "file": "archive-07-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-07.webp",
@@ -725,8 +725,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0224",
     "altEn": "DSC0224",
     "section": "archive"
@@ -745,8 +745,8 @@
       },
       {
         "file": "archive-08-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-08.webp",
@@ -756,8 +756,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0236",
     "altEn": "DSC0236",
     "section": "archive"
@@ -776,8 +776,8 @@
       },
       {
         "file": "archive-09-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-09.webp",
@@ -787,8 +787,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0300",
     "altEn": "DSC0300",
     "section": "archive"
@@ -807,8 +807,8 @@
       },
       {
         "file": "archive-10-sm.webp",
-        "width": 542,
-        "height": 813
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-10.webp",
@@ -818,8 +818,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 542,
-    "previewHeight": 813,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0301",
     "altEn": "DSC0301",
     "section": "archive"
@@ -838,8 +838,8 @@
       },
       {
         "file": "archive-11-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-11.webp",
@@ -849,8 +849,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC0317",
     "altEn": "DSC0317",
     "section": "archive"
@@ -869,8 +869,8 @@
       },
       {
         "file": "archive-12-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-12.webp",
@@ -880,8 +880,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7294",
     "altEn": "DSC7294",
     "section": "archive"
@@ -900,8 +900,8 @@
       },
       {
         "file": "archive-13-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-13.webp",
@@ -911,8 +911,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7295",
     "altEn": "DSC7295",
     "section": "selected"
@@ -931,8 +931,8 @@
       },
       {
         "file": "archive-15-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-15.webp",
@@ -942,8 +942,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7296",
     "altEn": "DSC7296",
     "section": "archive"
@@ -962,8 +962,8 @@
       },
       {
         "file": "archive-16-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-16.webp",
@@ -973,8 +973,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7367",
     "altEn": "DSC7367",
     "section": "archive"
@@ -993,8 +993,8 @@
       },
       {
         "file": "archive-17-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-17.webp",
@@ -1004,8 +1004,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7376",
     "altEn": "DSC7376",
     "section": "archive"
@@ -1024,8 +1024,8 @@
       },
       {
         "file": "archive-18-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-18.webp",
@@ -1035,8 +1035,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7379",
     "altEn": "DSC7379",
     "section": "archive"
@@ -1055,8 +1055,8 @@
       },
       {
         "file": "archive-19-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-19.webp",
@@ -1066,8 +1066,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7381",
     "altEn": "DSC7381",
     "section": "archive"
@@ -1086,8 +1086,8 @@
       },
       {
         "file": "archive-20-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-20.webp",
@@ -1097,8 +1097,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7382",
     "altEn": "DSC7382",
     "section": "archive"
@@ -1117,8 +1117,8 @@
       },
       {
         "file": "archive-21-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-21.webp",
@@ -1128,8 +1128,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7384",
     "altEn": "DSC7384",
     "section": "archive"
@@ -1148,8 +1148,8 @@
       },
       {
         "file": "archive-22-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-22.webp",
@@ -1159,8 +1159,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7390",
     "altEn": "DSC7390",
     "section": "archive"
@@ -1179,8 +1179,8 @@
       },
       {
         "file": "archive-23-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-23.webp",
@@ -1190,8 +1190,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC8223",
     "altEn": "DSC8223",
     "section": "archive"
@@ -1210,8 +1210,8 @@
       },
       {
         "file": "archive-24-sm.webp",
-        "width": 614,
-        "height": 921
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-24.webp",
@@ -1221,8 +1221,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 614,
-    "previewHeight": 921,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC8103",
     "altEn": "DSC8103",
     "section": "archive"
@@ -1241,8 +1241,8 @@
       },
       {
         "file": "archive-25-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-25.webp",
@@ -1252,8 +1252,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7354",
     "altEn": "DSC7354",
     "section": "archive"
@@ -1272,8 +1272,8 @@
       },
       {
         "file": "archive-26-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-26.webp",
@@ -1283,8 +1283,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7356",
     "altEn": "DSC7356",
     "section": "archive"
@@ -1303,8 +1303,8 @@
       },
       {
         "file": "archive-27-sm.webp",
-        "width": 547,
-        "height": 365
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-27.webp",
@@ -1314,8 +1314,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 547,
-    "previewHeight": 365,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7362",
     "altEn": "DSC7362",
     "section": "archive"
@@ -1334,8 +1334,8 @@
       },
       {
         "file": "archive-28-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-28.webp",
@@ -1345,8 +1345,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7364",
     "altEn": "DSC7364",
     "section": "archive"
@@ -1365,8 +1365,8 @@
       },
       {
         "file": "archive-29-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-29.webp",
@@ -1376,8 +1376,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC9958",
     "altEn": "DSC9958",
     "section": "archive"
@@ -1396,8 +1396,8 @@
       },
       {
         "file": "archive-30-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-30.webp",
@@ -1407,8 +1407,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC8091",
     "altEn": "DSC8091",
     "section": "archive"
@@ -1427,8 +1427,8 @@
       },
       {
         "file": "archive-31-sm.webp",
-        "width": 547,
-        "height": 820
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-31.webp",
@@ -1438,8 +1438,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 547,
-    "previewHeight": 820,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC9497",
     "altEn": "DSC9497",
     "section": "archive"
@@ -1458,8 +1458,8 @@
       },
       {
         "file": "archive-32-sm.webp",
-        "width": 614,
-        "height": 921
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-32.webp",
@@ -1469,8 +1469,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 614,
-    "previewHeight": 921,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC9499",
     "altEn": "DSC9499",
     "section": "archive"
@@ -1489,8 +1489,8 @@
       },
       {
         "file": "archive-33-sm.webp",
-        "width": 616,
-        "height": 924
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-33.webp",
@@ -1500,8 +1500,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 616,
-    "previewHeight": 924,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC8143",
     "altEn": "DSC8143",
     "section": "archive"
@@ -1520,8 +1520,8 @@
       },
       {
         "file": "archive-34-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-34.webp",
@@ -1531,8 +1531,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7332",
     "altEn": "DSC7332",
     "section": "archive"
@@ -1551,8 +1551,8 @@
       },
       {
         "file": "archive-35-sm.webp",
-        "width": 656,
-        "height": 984
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-35.webp",
@@ -1562,8 +1562,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 656,
-    "previewHeight": 984,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7877",
     "altEn": "DSC7877",
     "section": "archive"
@@ -1582,8 +1582,8 @@
       },
       {
         "file": "archive-36-sm.webp",
-        "width": 820,
-        "height": 547
+        "width": 1200,
+        "height": 800
       },
       {
         "file": "archive-36.webp",
@@ -1593,8 +1593,8 @@
     ],
     "width": 1800,
     "height": 1200,
-    "previewWidth": 820,
-    "previewHeight": 547,
+    "previewWidth": 1200,
+    "previewHeight": 800,
     "altRu": "DSC7521",
     "altEn": "DSC7521",
     "section": "archive"
@@ -1613,8 +1613,8 @@
       },
       {
         "file": "archive-37-sm.webp",
-        "width": 820,
-        "height": 1230
+        "width": 1200,
+        "height": 1800
       },
       {
         "file": "archive-37.webp",
@@ -1624,8 +1624,8 @@
     ],
     "width": 1200,
     "height": 1800,
-    "previewWidth": 820,
-    "previewHeight": 1230,
+    "previewWidth": 1200,
+    "previewHeight": 1800,
     "altRu": "DSC7898",
     "altEn": "DSC7898",
     "section": "archive"
