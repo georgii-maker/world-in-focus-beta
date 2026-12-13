@@ -1,0 +1,31 @@
+/* Новогоднее оформление — ёлки, гирлянда, снег. Собирается БЕТА-редактором. */
+.ny-layer{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.ny-tree{position:absolute;bottom:0;width:clamp(110px,13vw,210px);height:auto;opacity:.85;
+  filter:drop-shadow(0 0 18px rgba(124,200,244,.35));animation:ny-sway 7s ease-in-out infinite}
+.ny-tree.left{left:clamp(-10px,1.5vw,26px);transform-origin:bottom center}
+.ny-tree.right{right:clamp(-10px,1.5vw,26px);transform-origin:bottom center;animation-delay:-3.5s}
+@keyframes ny-sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.ny-garland{position:absolute;top:0;left:0;right:0;height:26px;
+  background:
+    radial-gradient(circle at 6px 22px, #bfe6ff 0 2.4px, transparent 3px) 0 0/24px 26px repeat-x,
+    radial-gradient(circle at 18px 22px, #7cc8f4 0 2.2px, transparent 2.8px) 0 0/24px 26px repeat-x;
+  filter:drop-shadow(0 0 7px rgba(191,230,255,.75));animation:ny-blink 3.2s ease-in-out infinite}
+@keyframes ny-blink{0%,100%{opacity:.75}50%{opacity:1}}
+.ny-snow{position:absolute;inset:0;
+  background-image:
+    radial-gradient(2px 2px at 12% 8%,#fff,transparent),
+    radial-gradient(1.6px 1.6px at 34% 22%,#dff1ff,transparent),
+    radial-gradient(2px 2px at 58% 12%,#fff,transparent),
+    radial-gradient(1.4px 1.4px at 78% 26%,#e8f6ff,transparent),
+    radial-gradient(1.8px 1.8px at 91% 15%,#fff,transparent);
+  background-size:100% 100%;opacity:.55;animation:ny-fall 14s linear infinite}
+@keyframes ny-fall{from{transform:translateY(-14%)}to{transform:translateY(14%)}}
+.lite .ny-layer .ny-tree,.lite .ny-layer .ny-garland,.lite .ny-layer .ny-snow{animation:none}
+.perf-low .ny-layer{display:none}
+@media (max-width:820px){
+  .ny-tree{width:clamp(76px,20vw,120px);opacity:.7}
+  .ny-snow{opacity:.35}
+}
+@media (prefers-reduced-motion:reduce){
+  .ny-tree,.ny-garland,.ny-snow{animation:none}
+}

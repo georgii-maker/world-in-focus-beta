@@ -1,0 +1,75 @@
+/* Синий зимний акцент — оверлей поверх styles.css.
+   Переопределяет семантические переменные темы. */
+:root{
+  --bg-obsidian:#040b16;
+  --bg-elevated:#0a1626;
+  --fg-primary:#f2f8ff;
+  --fg-secondary:rgba(210,235,255,.74);
+  --fg-muted:rgba(165,200,235,.48);
+  --accent-amber:#7cc8f4;
+  --accent-gold:#cfe8ff;
+  --accent-ember:#4f9fd6;
+  --accent:#9fd7ff;
+  --hairline:rgba(140,195,255,.13);
+  --bg:var(--bg-obsidian);
+  --fg:var(--fg-primary);
+  --soft:var(--fg-secondary);
+  --dim:#a9c6e3;
+  --line:var(--hairline);
+  --glass:#0a1b3066;
+  --frost:#0a1b31f2;
+  --pane:linear-gradient(145deg,#d9f0ff11 0%,#7cc8f406 45%,#0712206b 100%);
+  --edge-line:linear-gradient(165deg,#cfe8ff7a,#7cc8f429 28%,#ffffff05 52%,#57aee624 78%,#bfe6ff5c);
+  --shadow:0 18px 50px -18px #020a16b3;
+}
+
+[data-theme="light"]{
+  --bg:#e9f1fa;
+  --fg:#10233a;
+  --soft:#3c5a78;
+  --dim:#4a6a8a;
+  --line:#30546f33;
+  --glass:#f0f7ff75;
+  --frost:#f4f9ffed;
+  --shadow:0 18px 50px -18px #1c3a5c55;
+  --accent:#2f7fb8;
+  --accent-gold:#4f9fd6;
+  --accent-ember:#25699c;
+  --pane:linear-gradient(145deg,#eef6ff4d,#f8fcff82);
+}
+
+/* точечно: янтарные свечения и блики в тёмной теме */
+html[data-theme="dark"] .hero-media::after,
+html[data-theme="dark"] .scenery::after{
+  background:linear-gradient(180deg,rgba(4,11,22,0) 0%,rgba(4,11,22,.6) 100%);
+}
+
+
+/* ---------- синий бренд, кнопки, элементы ---------- */
+.brand{color:#cfe8ff !important}
+.brand svg{color:#7cc8f4}
+.hero-word, .hero-title span{color:#bfe6ff !important;
+  text-shadow:0 0 26px rgba(124,200,244,.45), 0 2px 30px rgba(2,8,16,.8)}
+em, h1 em, .eyebrow{color:#9fd7ff !important}
+
+/* кнопки — ледяной градиент */
+.button{
+  background:linear-gradient(135deg,#d9f0ff,#7cc8f4 55%,#57aee6) !important;
+  border-color:rgba(140,195,255,.45) !important;
+  color:#0b1420 !important;
+  font-weight:600;
+  box-shadow:inset 0 1px 0 #ffffff66, inset 0 -1px 0 #2f6f9e33, 0 12px 40px #020a16b3 !important;
+}
+.button:hover{background:linear-gradient(135deg,#eaf8ff,#a6dcff 55%,#78c4f2) !important;
+  transform:translateY(-1px)}
+.button .icon, .button svg{color:#0b1420}
+
+/* объём на герое: свечение + виньетка + тени текста */
+.hero-media::after{
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:
+    radial-gradient(120% 90% at 50% 26%, rgba(124,200,244,.16), transparent 56%),
+    linear-gradient(180deg, rgba(2,8,16,.12), rgba(2,8,16,.6) 88%) !important;
+}
+.hero-copy h1{text-shadow:0 2px 34px rgba(4,11,22,.9), 0 0 60px rgba(124,200,244,.22)}
+.hero-copy p, .hero-intro{text-shadow:0 1px 20px rgba(2,8,16,.92)}

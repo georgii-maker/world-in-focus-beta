@@ -1,0 +1,10 @@
+{
+  "animations": true,
+  "smooth": true,
+  "effects": true,
+  "perf": false,
+  "sound": false,
+  "respectReduced": true,
+  "preload": true,
+  "newyear": false
+}

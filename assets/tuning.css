@@ -1,0 +1,49 @@
+/* Плавность и производительность — файл собирается БЕТА-редактором. */
+
+/* совсем без эффектов: убираем дорогие размытия и стекло */
+.no-effects .bar,
+.no-effects .glass,
+.no-effects .panel,
+.no-effects dialog,
+.no-effects .chip,
+.no-effects .pill {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.no-effects .scenery,
+.no-effects canvas { filter: none !important; }
+
+/* без плавного скролла */
+.no-smooth,
+.no-smooth body { scroll-behavior: auto !important; }
+
+/* режим производительности: самое дорогое выключаем */
+.perf-low * {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+.perf-low canvas { display: none !important; }
+.perf-low .photo img,
+.perf-low .figure img { transform: none !important; }
+
+/* аккуратные подсказки браузеру (только для реально анимируемых слоёв) */
+.rise, .scenery, .hero-copy h1 span { backface-visibility: hidden; }
+
+/* на телефонах уменьшаем нагрузку от размытий */
+@media (max-width: 820px) {
+  .bar, .glass, dialog, .chip, .pill {
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+  }
+}
+
+/* уважение к системной настройке */
+@media (prefers-reduced-motion: reduce) {
+  html:not(.force-motion) * {
+    animation-duration: .001ms !important;
+    transition-duration: .001ms !important;
+  }
+}
