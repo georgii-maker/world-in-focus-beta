@@ -248,6 +248,10 @@ def main() -> int:
         if a in html:
             html = html.replace(a, b)
 
+    html = re.sub(r'data-en="[^"]*Ask the team[^"]*"',
+                  'data-en="All photographs are mine and remain my property. If a caption is missing, message me."',
+                  html)
+
     html = _scrub_card(html)
     html = _strip_version(html)
     html = _inject_newyear(html)
